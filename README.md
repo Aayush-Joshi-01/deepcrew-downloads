@@ -12,13 +12,13 @@ Get the latest version from [Releases](../../releases/latest).
 | System | File |
 | --- | --- |
 | Windows | `DeepCrew-<version>-win-x64.exe` (installer) or `.zip` |
-| Linux | Coming shortly (AppImage and `.deb`) |
+| Linux | `DeepCrew-<version>-linux-x86_64.AppImage` or `-amd64.deb` |
 | macOS | Coming soon |
 
-A Linux download for this version follows shortly, and a macOS version is coming soon.
+A macOS version is coming soon.
 
 The installers are not signed yet. On Windows, if SmartScreen appears, choose **More info**, then
-**Run anyway**.
+**Run anyway**. On Linux, make the AppImage executable first: `chmod +x DeepCrew-*.AppImage`.
 
 ## Guides
 
