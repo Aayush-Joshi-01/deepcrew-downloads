@@ -1,9 +1,16 @@
-# DeepCrew downloads
+# DeepCrew AI Desktop
 
 DeepCrew is a desktop assistant that works with your code and documents on your own computer,
 using the model you choose. It is built on [deepcrew-ai](https://pypi.org/project/deepcrew-ai/).
 
 This repository holds the installers and the guides. It does not hold the app's source code.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/start-dark.png">
+  <img src="images/start.png" alt="The DeepCrew start page">
+</picture>
+
+[Download](../../releases/latest) · [Features](docs/features.md) · [How to](docs/how-to.md) · [Documentation](https://deepcrew-ai.aayushjoshi.dev/desktop/overview)
 
 ## Download
 
@@ -15,10 +22,24 @@ Get the latest version from [Releases](../../releases/latest).
 | Linux | `DeepCrew-<version>-linux-x86_64.AppImage` or `-amd64.deb` |
 | macOS | Coming soon |
 
-A macOS version is coming soon.
-
 The installers are not signed yet. On Windows, if SmartScreen appears, choose **More info**, then
 **Run anyway**. On Linux, make the AppImage executable first: `chmod +x DeepCrew-*.AppImage`.
+
+## A closer look
+
+**Changes need your approval**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/project-dark.png">
+  <img src="images/project.png" alt="A proposed file change waiting for approval">
+</picture>
+
+**Workflows with several agents**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/workflows-dark.png">
+  <img src="images/workflows.png" alt="The workflow canvas">
+</picture>
 
 ## Guides
 
