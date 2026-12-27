@@ -1,0 +1,42 @@
+name: Bug report
+description: Report something that is not working as expected
+labels: ['bug']
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: '1.14.1'
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and model
+      description: For example openai/gpt-5 or ollama_chat/llama3. Never paste an API key.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: From the app's log folder. Remove anything private and any keys.
+      render: text
