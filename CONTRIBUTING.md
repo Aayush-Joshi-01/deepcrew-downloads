@@ -3,6 +3,11 @@
 This repository holds the installers and guides for DeepCrew AI Desktop. The app's source code is
 not here.
 
+## Contributing to the app
+
+Contributions are accepted. To contribute, contact
+[aayushjoshi.dev@gmail.com](mailto:aayushjoshi.dev@gmail.com).
+
 ## Ways to help
 
 - **Report a bug** or **suggest a feature** with an [issue](https://github.com/Aayush-Joshi-01/deepcrew-downloads/issues/new/choose).
