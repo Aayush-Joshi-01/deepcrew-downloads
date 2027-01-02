@@ -20,10 +20,12 @@ Get the latest version from [Releases](../../releases/latest).
 | --- | --- |
 | Windows | `DeepCrew-<version>-win-x64.exe` (installer) or `.zip` |
 | Linux | `DeepCrew-<version>-linux-x86_64.AppImage` or `-amd64.deb` |
-| macOS | Coming soon |
+| macOS | `DeepCrew-<version>-mac-arm64.dmg` (Apple silicon) or `-mac-x64.dmg` (Intel) |
 
 The installers are not signed yet. On Windows, if SmartScreen appears, choose **More info**, then
 **Run anyway**. On Linux, make the AppImage executable first: `chmod +x DeepCrew-*.AppImage`.
+On macOS, copy DeepCrew to Applications, then run
+`xattr -dr com.apple.quarantine /Applications/DeepCrew.app` in Terminal.
 
 ## A closer look
 
